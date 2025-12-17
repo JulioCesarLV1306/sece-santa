@@ -1,0 +1,31 @@
+package com.pj.enums;
+
+public enum ECallbackOptions {
+    Consulta_Expedientes,
+    POP,
+    Numero_Expediente,
+    DNI_Imputado,
+    Penal,
+    Familia,
+    Civil,
+    Laboral,
+    Extincion,
+    Todos,
+    Volver_FiltroBusqueda,
+    Acta,
+    Resolucion,
+    DDigitalizados,
+    Depositos,
+    RFirmas,
+    EspLegal,
+    Volver_FiltroDocumentos,
+    Fecha_Especifica,
+    Ultimo_Documento,
+    Todos_Documentos,
+    Volver_FiltroBusquedaArchivo,
+    Correo,
+    Chat,
+    Mismo_Expediente,
+    Otro_Expediente,
+    Terminar
+}

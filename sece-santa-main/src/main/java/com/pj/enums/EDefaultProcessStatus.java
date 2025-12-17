@@ -1,0 +1,30 @@
+package com.pj.enums;
+
+public enum EDefaultProcessStatus {
+    Incorrect_Status,
+    Registration_Form,
+    Welcome_User,
+    Get_Contact,
+    Incorrect_Option_Main_Menu,
+    Incorrect_Option_Exp_Menu,
+    Invalid_Format_Exp,
+    Correct_Format_Exp,
+    Correct_IdCard,
+    Invalid_IdCard,
+    Incorrect_Option_Search_Filter,
+    Is_Not_a_Number_Exp,
+    Out_Of_Range_Exp,
+    Zero_Exp,
+    Correct_Number_Row_Exp,
+    Incorrect_Option_File_Menu,
+    Incorrect_Option_Search_Type_Menu,
+    Is_Not_a_Number_Document,
+    Out_Of_Range_Document,
+    Correct_Number_Row_Document,
+    Zero_Document,
+    Incorrect_Option_Send_Menu,
+    Incorrect_Option_Last_Menu,
+    Incorrect_IdCard_POP,
+    Correct_IdCard_POP,
+    Masivo
+}
